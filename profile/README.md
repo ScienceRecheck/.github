@@ -4,11 +4,11 @@
 
 We check published science in the public interest. We document reproducible results, investigate errors and possible misconduct, and welcome corrections. Confirming a result, correcting an error and resolving an unfounded suspicion all have value. We investigate plagiarism, misleading manipulation, fabrication and fraud, and we revise our own conclusions when the evidence requires it.
 
-## [The Dauxois collection](https://github.com/ScienceRecheck/physics)
+## [The Dauxois collection](https://github.com/ScienceRecheck/The-Dauxois-collection)
 
 **Open for independent review.** Explore 37 findings from a collection of 151 PDFs. This preliminary, AI-assisted review includes successful reproductions, discrepancies and open questions.
 
-[Browse the 151 PDFs](https://github.com/ScienceRecheck/physics/blob/main/PDFS.md) · [Read the findings](https://github.com/ScienceRecheck/physics/blob/main/FINDINGS.md) · [Reproduce a check](https://github.com/ScienceRecheck/physics/blob/main/SOURCES.md)
+[Browse the 151 PDFs](https://github.com/ScienceRecheck/The-Dauxois-collection/blob/main/PDFS.md) · [Read the findings](https://github.com/ScienceRecheck/The-Dauxois-collection/blob/main/FINDINGS.md) · [Reproduce a check](https://github.com/ScienceRecheck/The-Dauxois-collection/blob/main/SOURCES.md)
 
 ## Start with the method
 
