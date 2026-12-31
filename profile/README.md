@@ -4,6 +4,12 @@
 
 We check published science in the public interest. We document reproducible results, investigate errors and possible misconduct, and welcome corrections. Confirming a result, correcting an error and resolving an unfounded suspicion all have value. We investigate plagiarism, misleading manipulation, fabrication and fraud, and we revise our own conclusions when the evidence requires it.
 
+## [The Dauxois Collection](https://github.com/ScienceRecheck/physics)
+
+**Physics · Open for independent review.** Explore 37 findings from a collection of 151 PDFs. This preliminary, AI-assisted review includes successful reproductions, discrepancies and open questions.
+
+[Browse the 151 PDFs](https://github.com/ScienceRecheck/physics/blob/main/PDFS.md) · [Read the findings](https://github.com/ScienceRecheck/physics/blob/main/FINDINGS.md) · [Reproduce a check](https://github.com/ScienceRecheck/physics/blob/main/SOURCES.md)
+
 ## Start with the method
 
 The charter, protocol, templates and a fictional worked review are in **[ScienceRecheck/methodology](https://github.com/ScienceRecheck/methodology)**, release **[v1.0.0](https://github.com/ScienceRecheck/methodology/tree/v1.0.0)**.
