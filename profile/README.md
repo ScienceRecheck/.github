@@ -12,16 +12,18 @@ We check published science in the public interest. We document reproducible resu
 
 ## Start with the method
 
-The charter, protocol, templates and a fictional worked review are in **[ScienceRecheck/methodology](https://github.com/ScienceRecheck/methodology)**, release **[v1.0.0](https://github.com/ScienceRecheck/methodology/tree/v1.0.0)**.
+**[ScienceRecheck methodology v1.1.0](https://github.com/ScienceRecheck/methodology/releases/tag/v1.1.0)** includes two offline tools, a review protocol and fictional exercises. [Read the release notes](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/CHANGELOG.md) or [browse the repository](https://github.com/ScienceRecheck/methodology).
 
 | Your task | Where to start |
 |---|---|
-| Define a question and decide what would count as agreement | [Review protocol](https://github.com/ScienceRecheck/methodology/blob/v1.0.0/METHOD.md) |
-| See a conclusion corrected, and a false alarm withdrawn | [Worked example](https://github.com/ScienceRecheck/methodology/blob/v1.0.0/example/review.md) |
-| Challenge this method | [Corrections](https://github.com/ScienceRecheck/methodology/blob/v1.0.0/CONTRIBUTING.md) |
+| Define a question and decide what would count as agreement | [Review protocol](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/METHOD.md) |
+| Check a table from two independent readings | [Arithmetic and statistical checks](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/SCREENING.md) |
+| Trace earlier texts, methods, figures and results across languages | [Comparison guide](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/COMPARISON.md) |
+| See how a reviewer withdrew a false alarm | [Worked example](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/example/challenge.md) |
+| Challenge this method | [Corrections](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/CONTRIBUTING.md) |
 
 Pick one claim. Name the exact source and version. State what would count as agreement, and leave a test that could change the conclusion. Separate what was observed, what might explain it, and how it might affect the result. Record a successful reproduction and a false alarm with the same care as a discrepancy.
 
-A discrepancy describes a result. Identifying its cause, its consequences and anyone responsible requires separate evidence. The [charter](https://github.com/ScienceRecheck/methodology/blob/v1.0.0/CHARTER.md) states that standard.
+A discrepancy describes a result. Identifying its cause, its consequences and anyone responsible requires separate evidence. The [charter](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/CHARTER.md) states that standard.
 
-The method, templates, example and code are available under the [MIT License](https://github.com/ScienceRecheck/methodology/blob/v1.0.0/LICENSE). Cite the [project citation](https://github.com/ScienceRecheck/methodology/blob/v1.0.0/CITATION.cff) and the commit you used. This page was drafted with AI assistance.
+The method, templates, examples and code are available under the [MIT License](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/LICENSE). Cite the [project citation](https://github.com/ScienceRecheck/methodology/blob/v1.1.0/CITATION.cff) and the commit you used. This page was drafted with AI assistance.
